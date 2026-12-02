@@ -20,4 +20,5 @@ preferred-citation:
     - family-names: Peng
       given-names: Qian
   year: 2026
-  url: "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals/blob/main/paper.pdf"
+  doi: "10.5281/zenodo.24747778"
+  url: "https://doi.org/10.5281/zenodo.24747778"
