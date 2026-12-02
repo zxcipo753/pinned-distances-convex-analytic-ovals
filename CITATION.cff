@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript when using this work."
+type: software
+title: "Pinned distances on convex analytic ovals"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+  - family-names: Peng
+    given-names: Qian
+version: 1.0.0
+date-released: 2026-12-02
+license: CC-BY-4.0
+repository-code: "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals"
+preferred-citation:
+  type: manuscript
+  title: "Pinned distances on convex analytic ovals"
+  authors:
+    - family-names: Wu
+      given-names: Peiwei
+    - family-names: Peng
+      given-names: Qian
+  year: 2026
+  url: "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals/blob/main/paper.pdf"

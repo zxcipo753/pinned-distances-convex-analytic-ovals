@@ -1,0 +1,170 @@
+\documentclass[11pt]{amsart}
+\usepackage{amssymb,mathtools,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Pinned distances on convex analytic ovals},pdfauthor={Peiwei Wu and Qian Peng}}
+\raggedbottom
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\RR}{\mathbb R}
+\newcommand{\GG}{\Gamma}
+\title{Pinned distances on convex analytic ovals}
+\author{Peiwei Wu}
+\author{Qian Peng}
+\subjclass[2020]{52C10, 05D99}
+\keywords{Pinned distances, isosceles triangles, convex curves, Elekes--Szab\'o theorem}
+\date{December 2, 2026}
+\begin{document}
+\begin{abstract}
+Let \(P\) consist of \(n\) points on a fixed noncircular strictly convex real-analytic oval in the plane. Some point of \(P\) determines at least \(n-1-O_\Gamma(n^{5/6})\) distinct positive distances. If the oval lies on an algebraic curve of degree at most \(d\), the loss is \(O_d(n^{5/7})\). We prove these bounds by counting isosceles triples. The two intersections of a perpendicular bisector with the oval give connected analytic sheets. An additive incidence relation on either sheet would make the curve have constant curvature. The analytic hypothesis matters even for a fixed oval of positive curvature containing no circular arc. We construct smooth ovals of this kind on which every pin of arbitrarily large samples determines at most a prescribed fraction of the sample size, for any fraction greater than one half and less than one.
+\end{abstract}
+\maketitle
+
+\section{The fixed-curve problem}
+For a nonempty finite planar set \(P\) put
+\[
+ D_P(p)=\#\{|p-q|:q\in P\setminus\{p\}\}.
+\]
+Erd\H{o}s asked whether every \(n\)-point set in convex position has a point
+with \(D_P(p)\ge\lfloor n/2\rfloor\) \cite{erdos}. The regular polygon attains equality at every vertex. For unrestricted convex sets, Nivasch, Pach, Pinchasi and Zerbib proved the lower bound \((13/36+1/22701)n-O(1)\) \cite{nppz}, and Kominers has announced a further improvement \cite{kominers}. For points constrained to algebraic curves, an established approach counts distances among all pairs \cite{pdz,sz}. Here the pin must be one of the given points, and the quantity to control is the number of repetitions at that pin.
+
+An \emph{oval} will mean a regular simple closed plane curve bounding a strictly convex body. Strict convexity allows the curvature to vanish at isolated points. Write \(I(P)\) for the number of ordered triples \((p,q,r)\in P^3\) with \(q\ne r\) and \(|p-q|=|p-r|\).
+
+\begin{theorem}\label{thm:main}
+Let \(\GG\) be a noncircular real-analytic oval. For any \(n\) points \(P\) on \(\GG\),
+\[
+ I(P)=O_\GG(n^{11/6}),\qquad
+ \max_{p\in P}D_P(p)\ge n-1-O_\GG(n^{5/6}).
+\]
+If \(\GG\) is contained in the zero set of a nonzero polynomial of degree at most \(d\), the respective bounds are \(O_d(n^{12/7})\) and \(n-1-O_d(n^{5/7})\).
+\end{theorem}
+
+In particular, a fixed noncircular analytic oval satisfies the conjectured half bound for all sufficiently large sample sizes. On a circle every pinned distance has multiplicity at most two and the half bound holds at every size. A public conic argument also obtains the half bound at every size on an ellipse \cite{conic}. Here the gain on a fixed noncircular oval is asymptotically linear over the half bound. Section~\ref{sec:smooth} gives two examples that describe the dependence on the curve.
+
+The incidence theorems we use give power savings unless an equation on three coordinates becomes addition after separate local reparametrizations. For a circle such a relation is present: the perpendicular bisector of a chord meets the circle at its two angular midpoints. The central point of the proof is that even a relation valid on a small open patch of triples forces an analytic oval to be circular. On an oval which is not a circle a perpendicular bisector still has two intersections. One of them can be far from the chord. We follow that branch as the ordered chord varies.
+
+\section{The two bisector intersections}
+\begin{lemma}\label{lem:sheets}
+The distinct ordered pairs of points \(q,r\) of an analytic oval form an open annulus. Their perpendicular bisector meets the oval in two points. Each intersection is an analytic function of \((q,r)\) on the annulus. Both graphs continue to the same local analytic graph at a coincident triple \((p,q,r)=(w,w,w)\).
+\end{lemma}
+\begin{proof}
+The chord midpoint \(m\) lies in the interior of the convex body. The line through \(m\) perpendicular to \(r-q\) crosses its boundary transversely at both ends of a nondegenerate segment, since a tangent line is supporting. The signs of \(\det(r-q,p-m)\) distinguish the intersections; the implicit function theorem gives the asserted analytic graphs. A starting point on a circle and a positive angular increment less than one turn parametrize the ordered pairs, proving connectedness.
+
+Put \(w=g(s)\) in a local regular analytic parametrization. In parameters \(z,x,y\) for \(p,q,r\) the equation near \(w\) is
+\[
+ \left(g(z)-\tfrac12(g(x)+g(y))\right)\cdot
+             \frac{g(y)-g(x)}{y-x}=0.
+\]
+The divided difference extends analytically. The \(z\) derivative at \(z=x=y=s\) is \(|g'(s)|^2\). Thus one obtains an analytic \(z=k(x,y)\), symmetric in \(x,y\), with \(k(x,x)=x\) and \(k_x=k_y=1/2\) on the diagonal. On each open half of a sufficiently small rectangle the label of this solution is constant. Swapping \(x,y\) reverses the label. Consequently each of the two global sheets contains an open half of the same local graph.
+\end{proof}
+
+\begin{lemma}\label{lem:web}
+If open coordinate arcs on one sheet admit a relation
+\[
+                 A(x)+B(y)+C(z)=0
+\]
+with separate analytic local diffeomorphisms, then \(\GG\) is a circle.
+\end{lemma}
+\begin{proof}
+Choose a positive analytic periodic parameter on the oval; the polar angle about an interior point is one such parameter. Lift the annulus to its strip \(0<y-x<2\pi\). On that strip the parameter of the chosen pin is an analytic real-valued lift \(z=P(x,y)\). On the asserted patch it satisfies
+\[
+             \partial_x\partial_y\log|P_x/P_y|=0.
+\]
+This condition is preserved under separate analytic changes of each coordinate with nonzero derivative. Multiplying by \(P_x^2P_y^2\) expresses the left-hand side as the analytic numerator
+\[
+ P_y^2(P_xP_{xxy}-P_{xx}P_{xy})
+       -P_x^2(P_yP_{xyy}-P_{yy}P_{xy}).
+\]
+Its vanishing extends throughout the connected strip, including points at which an individual partial is zero. By Lemma~\ref{lem:sheets} it extends across one side of the diagonal to the local function \(k\). There \(k_xk_y\ne0\) after shrinking.
+
+Integration gives \(k_x/k_y=a'(x)/b'(y)\) with nonvanishing analytic derivatives. The gradients of \(k\) and \(a(x)+b(y)\) are parallel, so the implicit function theorem gives \(k=H(a(x)+b(y))\), with \(H\) locally invertible. Symmetry gives \(a(x)-b(x)=a(y)-b(y)\). Using \(k(x,x)=x\) now gives \(2a(k(x,y))=a(x)+a(y)\).
+Write \(h(u)=g(a^{-1}(u))\). The chords from \(h(u)\) to \(h(u+v)\) and \(h(u-v)\) have equal lengths for all sufficiently small \(v\).
+
+The cubic coefficient of \(|h(u+v)-h(u)|^2\) is \(h'\cdot h''\), so the speed is constant. Differentiation gives \(h'\cdot h'''=-|h''|^2\) and \(h'\cdot h''''=-3h''\cdot h'''\). The quintic coefficient is therefore
+\[
+   \tfrac1{12}h'\cdot h''''+\tfrac16h''\cdot h'''
+                 =-\tfrac1{12}h''\cdot h'''.
+\]
+It vanishes as well, so \(|h''|\) is constant. A constant-speed plane arc with constant absolute curvature lies on a line or a circle, by the Frenet equations, including the zero-curvature case. The equation of that line or circle continues analytically along the entire oval. A regular simple closed oval cannot lie on a line and must fill a circle if contained in one.
+\end{proof}
+
+\section{Bounds on finite grids}
+Every compact real-analytic oval is definable in the structure of restricted real-analytic functions: finitely many regular parametrizations on compact intervals suffice. Choose finitely many relatively open interval charts that cover it, with each chart map and inverse definable and real analytic. For every triple of charts take the relation
+\[
+ Q=\{(x,y,z):q(x)\ne r(y),\
+              |p(z)-q(x)|=|p(z)-r(y)|\}.
+\]
+All its one-coordinate fibers are finite. For fixed endpoints this follows from Lemma~\ref{lem:sheets}. For a fixed pin and one endpoint, a circle meets a noncircular analytic oval finitely often: infinitely many intersections on the compact oval would give an accumulation point and hence an analytic identity. Radius zero causes no difficulty. O-minimal uniform finiteness bounds these finite fibers simultaneously.
+
+Apply Chernikov, Peterzil and Starchenko \cite[Corollary 6.21 and Remark 6.22]{cps} in the expansion by restricted analytic functions and the exponential. For a fiber-finite ternary relation on real interval coordinates their alternatives give a bound \(O_Q(n^{11/6})\) on \(n\)-by-\(n\)-by-\(n\) grids, or a local additive representation, which can be taken analytic here. An additive patch contains a neighborhood on one of our labeled sheets, and Lemma~\ref{lem:web} excludes it. Summation over chart triples gives the first bound on \(I(P)\). Sets with fewer than \(n\) coordinate values may be enlarged for the grid bound.
+
+For the algebraic case, choose an irreducible complex plane curve \(C\) of degree at most \(d\) containing \(\GG\). Such a component exists by applying the identity theorem to a factorization of an equation for the oval. Its complex conjugate is the same component. Let \(S\) be the complex Zariski closure of one of the labeled real sheets in \(C^3\). It is irreducible, since a product of analytic functions vanishing on a connected analytic manifold has a factor vanishing identically. The two sheets have the same closure: a polynomial vanishing on one sheet vanishes on an open half of the local graph in Lemma~\ref{lem:sheets}, hence on the entire local graph, and then on the other connected sheet.
+
+The projection of \(S\) onto the endpoints is dominant onto \(C^2\), because distinct pairs on two open real arcs are Zariski dense in the product. Also \(S\) lies in the proper hypersurface in \(C^3\) cut out by the difference of the two squared distances (extended as quadratic polynomials). It is proper by evaluation at \(p=q\ne r\) on the real oval. Thus \(S\) has dimension two and is a component of that intersection. The three plane equations on separate coordinate pairs and the quadratic equation give \(\deg S\le 2d^3\) by affine B\'ezout.
+
+Take a real linear coordinate \(\ell\) on the plane which is a local parameter near \(w\) in Lemma~\ref{lem:sheets}. Its fibers on \(C\) have size at most \(d\). Applying \(\ell\) separately to \(p,q,r\) gives an image whose closure is an irreducible hypersurface \(Z(F)\subset\mathbb C^3\) of degree at most \(2d^3\); linear projection does not increase degree. Its irreducible equation can be chosen real. The projected local graph depends on both endpoint parameters since \(k_x=k_y=1/2\) at the diagonal; thus \(F\) depends on all three coordinates. Every open piece of this local graph is Zariski dense in \(Z(F)\), by the identity theorem as above. If \(F\) encoded additive group structure in the algebraic Elekes--Szab\'o dichotomy, a generic smooth part of the graph would admit separate local holomorphic coordinates in which the relation was additive. Taking logarithmic derivatives, and restricting back to the real graph, gives the same vanishing mixed derivative as in Lemma~\ref{lem:web}. Its analytic continuation forces a circle. Applying Solymosi and Zahl \cite[Theorem 1.4]{sz} and allowing at most \(d^3\) lifts of each grid point gives \(I(P)=O_d(n^{12/7})\).
+
+For a pin \(p\), a positive distance occurring \(j\) times contributes \(j-1\) lost distances and \(j(j-1)\) ordered triples. Thus
+\[
+ \sum_{p\in P}\big(n-1-D_P(p)\big)\le I(P)/2 .
+\]
+Averaging proves Theorem~\ref{thm:main}. More generally, at most \(I(P)/(2t)\) pins lose at least \(t>0\) distances.
+
+\section{Smooth ovals and varying analytic ovals}\label{sec:smooth}
+\begin{theorem}\label{thm:smooth}
+For every \(\tfrac12<c<1\) there is a fixed \(C^\infty\) oval of positive curvature containing no circular arc of positive length, and arbitrarily large finite subsets \(P\) of it with \(D_P(p)\le c|P|\) for every \(p\in P\).
+\end{theorem}
+\begin{proof}
+Choose a compact nowhere dense subset \(K\) of the angular circle of normalized Lebesgue measure \(\alpha>1/(2c)\); for example remove a dense open set of sufficiently small measure. On every complementary interval \(J=(a,a+L)\) place the positive analytic bump
+\[
+ b_J(\theta)= e^{-1/L^2}
+       \exp\!\left(-\frac{1}{s(1-s)}\right),\qquad
+ s=(\theta-a)/L .
+\]
+Extend each bump by zero and put \(b=\sum_J b_J\). For each \(k\), its summands have \(C^k\) norms bounded by \(C_k e^{-1/L^2}\max(1,L^{-k})\). These bounds are summable since \(\sum L=2\pi\). Thus \(b\) is smooth and flat at every point of \(K\). For small fixed \(\epsilon>0\) the radial graph \(1+\epsilon b(\theta)\) has positive curvature by \(C^2\) closeness to the unit circle.
+
+A circular subarc would meet the interior of some complementary interval in an open subarc. The circle equation would then hold on that whole interval by analyticity. At its endpoint the two-jet of the oval is the two-jet of the unit circle. Its osculating circle is unique and equals the unit circle. This contradicts the strict positivity of the bump on the interval.
+
+Rotate a regular \(N\)-gon uniformly on the unit circle. The expected number of vertices whose arguments lie in \(K\) is \(\alpha N\). Choose a rotation attaining at least that number and retain those vertices as \(P\). All lie on the oval. Every pinned distance occurs among the chord lengths of the regular \(N\)-gon, so \(D_P(p)\le \lfloor N/2\rfloor\le |P|/(2\alpha)<c|P|\). The sample sizes tend to infinity.
+\end{proof}
+
+There is also a quantitative obstruction to making the algebraic estimate independent of the degree. For each \(d\ge3\) consider
+\[
+ x^2+y^2-1+\epsilon\,\operatorname{Im}\!\big((x+iy)^d\big)=0,
+\]
+where the last term means the imaginary part of the \(d\)-th power. For sufficiently small nonzero \(\epsilon\) this equation has a compact analytic oval of positive curvature near the unit circle: in polar coordinates the radial derivative at \(\epsilon=0,\ r=1\) equals two uniformly in the angle. The oval meets the unit circle at the regular \(2d\)-gon given by \(\sin(d\theta)=0\). It is noncircular since any three of these vertices uniquely determine the unit circle and the circle does not satisfy the equation identically. The number \(2d\) attains the B\'ezout bound for intersection with a circle. Each pin sees \(d\) positive distances. Thus any coefficient \(K_d\) for a bound \(D_P(p)\ge n-1-K_d n^{5/7}\) at some pin for every \(n\) must satisfy
+\[
+                         K_d\ \ge\ (d-1)(2d)^{-5/7}.
+\]
+The perturbation may be made arbitrarily small for each \(d\), even along a sequence converging to the unit circle in every fixed \(C^k\) norm. These examples attain the conjectured half bound exactly.
+
+How much freedom does the supporting curve allow? If its degree may depend on the points, an algebraic oval can pass through any prescribed finite configuration in strictly convex position.
+
+\begin{lemma}\label{lem:interpolate}
+For any \(n\ge3\) points \(p_1,\ldots,p_n\) in strictly convex position there is a real polynomial \(F\) with uniformly positive definite Hessian such that the compact level set \(F=1\) is a regular oval containing them all.
+\end{lemma}
+\begin{proof}
+Choose unit outward support vectors \(u_j\) with \(u_j\cdot(p_i-p_j)<0\) for \(i\ne j\), possible since every point is exposed. Fix \(B\) larger than the diameter. Put \(a_j(x)=1+u_j\cdot(x-p_j)/B\); then \(a_j(p_j)=1\) and \(0<a_j(p_i)<1\) for \(i\ne j\).
+Choose \(\delta>0\) so small that \(b_i=1-\delta |p_i|^2>3/4\) for every \(i\). As \(k\to\infty\), the matrix \(A_k=(a_j(p_i)^{2k})_{ij}\) tends to the identity. Consequently \(w=A_k^{-1}b\) exists and is strictly positive entrywise for all sufficiently large \(k\). Set
+\[
+             F(x)=\delta|x|^2+\sum_{j=1}^n w_j a_j(x)^{2k}.
+\]
+Then \(F(p_i)=1\), and every summand after the quadratic has positive semidefinite Hessian. The sublevel \(F\le1\) is compact by coercivity and has nonempty interior by strict convexity, since the midpoint of two different \(p_i\)'s has \(F<1\). No point of the level is critical: a critical point is the unique minimum. Thus the level is its regular analytic boundary, and its curvature is positive by the Hessian bound.
+\end{proof}
+
+It follows that the half bound for \emph{every finite sample of every algebraic oval, with no lower cutoff on sample size}, is equivalent to the original conjecture. For nonconcyclic configurations the interpolating oval necessarily differs from a circle. The degree in this interpolation and the degree-dependent threshold in Theorem~\ref{thm:main} cannot simply be interchanged.
+
+\section*{Author contributions and use of AI}
+The authors selected Erd\H{o}s's pinned-distance problem for investigation. Codex assisted with the literature search, the bisector and curvature arguments, and drafting and revising the manuscript. Codex also formalized the finite jet identities and the distance-shell counting and averaging lemmas in Lean. The incidence estimates used in the proof are the published mathematical results cited below.
+
+\begin{thebibliography}{9}
+\bibitem{cps} A. Chernikov, Y. Peterzil and S. Starchenko, \emph{Model-theoretic Elekes--Szab\'o for stable and o-minimal hypergraphs}, \href{https://doi.org/10.1215/00127094-2023-0018}{Duke Math. J. \textbf{173} (2024), 419--512}; references to corollary numbers are to \href{https://arxiv.org/abs/2104.02235}{arXiv:2104.02235v2}.
+\bibitem{erdos} P. Erd\H{o}s, \emph{On sets of distances of \(n\) points}, Amer. Math. Monthly \textbf{53} (1946), 248--250.
+\bibitem{kominers} S. D. Kominers, \emph{A (slightly) stronger lower bound on the number of distinct distances from a vertex of a convex polygon}, \href{https://scottkom.com/assets/articles/Kominers_Distinct_Distances_from_a_Vertex.pdf}{working paper}, July 2026.
+\bibitem{nppz} G. Nivasch, J. Pach, R. Pinchasi and S. Zerbib, \emph{The number of distinct distances from a vertex of a convex polygon}, J. Comput. Geom. \textbf{4} (2013), 1--12.
+\bibitem{pdz} J. Pach and F. de Zeeuw, \emph{Distinct distances on algebraic curves in the plane}, \href{https://doi.org/10.1145/2582112.2582135}{Proc. 30th Annu. Sympos. Comput. Geom.} (2014), 549--557.
+\bibitem{conic} NikitaSergeev07, \emph{Conic case of Erd\H{o}s problem 982}, \href{https://gist.github.com/NikitaSergeev07/a9e1123df1306b8d45f57ec7b140a816}{public working notes}, accessed December 2, 2026.
+\bibitem{sz} J. Solymosi and J. Zahl, \emph{Improved Elekes--Szab\'o type estimates using proximity}, \href{https://doi.org/10.1016/j.jcta.2023.105813}{J. Combin. Theory Ser. A \textbf{201} (2024), 105813}.
+\end{thebibliography}
+\end{document}

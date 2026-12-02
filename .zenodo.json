@@ -1,0 +1,41 @@
+{
+  "title": "Pinned distances on convex analytic ovals",
+  "description": "<p>For n points on a fixed noncircular strictly convex real-analytic closed plane curve, some point determines at least n − 1 − O(n<sup>5/6</sup>) distinct positive distances. On algebraic ovals of degree at most d the loss is O<sub>d</sub>(n<sup>5/7</sup>). The paper proves that a local additive structure for the isosceles-triple relation forces constant curvature. Smooth ovals of positive curvature with no circular arc can have arbitrarily large samples in which every pin sees at most cn distances for any prescribed 1/2 &lt; c &lt; 1.</p><p>The manuscript gives the geometric and incidence proofs. The accompanying Lean 4 files verify six supporting lemmas on chord expansions, constant speed, distance shells and averaging. The unrestricted Erdős problem 982 remains open.</p><p>The authors selected Erdős’s pinned-distance problem. Codex assisted with literature search, proof development, Lean formalization and drafting and revising the manuscript.</p>",
+  "creators": [
+    {
+      "name": "Wu, Peiwei"
+    },
+    {
+      "name": "Peng, Qian"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "language": "eng",
+  "keywords": [
+    "discrete geometry",
+    "pinned distinct distances",
+    "convex curves",
+    "real analytic ovals",
+    "isosceles triangles",
+    "Elekes–Szabó theorem",
+    "Erdős problem 982",
+    "Lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.erdosproblems.com/982",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

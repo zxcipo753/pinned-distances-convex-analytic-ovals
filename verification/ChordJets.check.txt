@@ -1,0 +1,6 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ChordJets.lean SHA-256  6af9d9b898de1782c794c09a4b8907aef54c623593e731774c50d424fbe28581
+'PinnedDistances.odd_squared_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedDistances.constant_speed_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedDistances.quintic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0

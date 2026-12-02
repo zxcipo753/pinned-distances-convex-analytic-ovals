@@ -1,0 +1,6 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+ShellCounts.lean SHA-256  d7df5e1b69bf13fbd08711304e38b2dfb3e2eaab7dc79e2315dfaa416925bb89
+'PinnedDistances.orderedCollisions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedDistances.twice_row_deficit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PinnedDistances.exists_pin_twice_deficit_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0
