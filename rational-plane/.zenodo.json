@@ -1,0 +1,34 @@
+{
+  "title": "Average pinned distances in the rational plane",
+  "description": "<p>For n ≥ 2 rational planar points with no three collinear, the sum of the positive pinned-distance counts is at least n²/2. Some point therefore determines at least ⌈n/2⌉ distinct distances. This proves the rational-coordinate case of Erdős problem 982 and implies Fishburn’s proposed lower bound for convex polygons with rational vertices. The proof uses Gaussian integer parity and the multiplicity of witnesses on perpendicular bisectors. A strictly convex integer octagon attains equality. The main theorems and the example are verified in Lean 4.</p><p>Peiwei Wu and Qian Peng selected the rational-coordinate case. Codex assisted with the literature search, derived the proof, formalized it in Lean, and drafted and revised the manuscript.</p>",
+  "creators": [
+    {
+      "name": "Wu, Peiwei"
+    },
+    {
+      "name": "Peng, Qian"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "language": "eng",
+  "keywords": [
+    "pinned distances",
+    "discrete geometry",
+    "rational coordinates",
+    "convex polygons",
+    "Erdős problem 982",
+    "Lean 4"
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-02",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals/tree/main/rational-plane",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+Lean 4.33.1
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Command: lake build
+
+✔ [8706/8715] Built RationalBisector (1.4s)
+ℹ [8707/8715] Built RationalParitySplit (2.0s)
+info: verification/RationalParitySplit.lean:146:0: 'RationalParitySplit.exists_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8708/8715] Built RationalOctagon (3.1s)
+info: verification/RationalOctagon.lean:39:0: 'RationalOctagon.card_sites' depends on axioms: [propext, Quot.sound]
+info: verification/RationalOctagon.lean:40:0: 'RationalOctagon.distances_at_each_site' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalOctagon.lean:41:0: 'RationalOctagon.four_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalOctagon.lean:42:0: 'RationalOctagon.distances_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalOctagon.lean:43:0: 'RationalOctagon.no_three_collinear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalOctagon.lean:44:0: 'RationalOctagon.strict_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8709/8715] Built RationalEuclidean (2.5s)
+ℹ [8710/8715] Built ShellCounts (4.8s)
+info: verification/ShellCounts.lean:71:0: 'PinnedDistances.orderedCollisions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ShellCounts.lean:72:0: 'PinnedDistances.twice_row_deficit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ShellCounts.lean:73:0: 'PinnedDistances.exists_pin_twice_deficit_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8711/8715] Built RationalShells (4.3s)
+✔ [8712/8715] Built RationalInduction (4.7s)
+ℹ [8713/8715] Built RationalHalf (4.4s)
+info: verification/RationalHalf.lean:48:0: 'RationalHalf.sum_squared_distance_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalHalf.lean:49:0: 'RationalHalf.exists_pin_ceiling_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8714/8715] Built RationalPinnedDistances (4.0s)
+info: verification/RationalPinnedDistances.lean:40:0: 'RationalPinnedDistances.average_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalPinnedDistances.lean:41:0: 'RationalPinnedDistances.exists_pin_ceiling_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalPinnedDistances.lean:42:0: 'RationalPinnedDistances.convex_polygon' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/RationalPinnedDistances.lean:43:0: 'RationalPinnedDistances.octagon_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8715 jobs).

@@ -1,0 +1,177 @@
+\documentclass[11pt]{amsart}
+\usepackage[letterpaper,textwidth=5.7in,textheight=8.1in,centering]{geometry}
+\usepackage{amssymb,mathtools,microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Average pinned distances in the rational plane},
+  pdfauthor={Peiwei Wu and Qian Peng}}
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\QQ}{\mathbb Q}
+\newcommand{\ZZ}{\mathbb Z}
+\title{Average pinned distances in the rational plane}
+\author{Peiwei Wu}
+\author{Qian Peng}
+\subjclass[2020]{52C10}
+\keywords{Pinned distances, rational plane, isosceles triangles, convex polygons}
+\date{December 2, 2026}
+
+\begin{document}
+\begin{abstract}
+Let \(P\) be a set of \(n\ge2\) points in the rational plane with no
+three collinear. We prove that the sum, over \(p\in P\), of the number of
+distinct positive distances from \(p\) is at least \(n^2/2\).
+Consequently some point determines at least \(\lceil n/2\rceil\)
+distances. The proof partitions a Gaussian integer realization of \(P\)
+into two parity classes. At each pin their distance lists are disjoint.
+Counting how often pairs in the larger class can have an equidistant
+witness in the smaller class gives an induction on the number of points.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+
+For a finite planar set \(P\) and a point \(p\in P\), write \(D_P(p)\)
+for the number of distinct positive distances from \(p\) to \(P\).
+Erd\H{o}s conjectured that every convex \(n\)-gon has a vertex \(p\)
+with \(D_P(p)\ge\lfloor n/2\rfloor\) \cite{erdos}.
+Fishburn proposed the stronger inequality \(\sum_{p\in P}D_P(p)\ge
+\binom n2\) for its vertex set \cite{fishburn}. Bounds for the convex
+problem use the fact that repeated distances at a pin produce
+isosceles triangles. Nivasch, Pach, Pinchasi and Zerbib \cite{nppz}
+obtained a lower bound of \((13/36+\varepsilon)n-O(1)\) for the
+best pin, for some absolute \(\varepsilon>0\).
+
+\begin{theorem}\label{thm:main}
+Let \(P\subset\QQ^2\) be a set of \(n\ge2\) points with no three
+collinear. Then
+\[
+                \sum_{p\in P}D_P(p)\ \ge\ \frac{n^2}{2}.
+\]
+In particular, some \(p\in P\) determines at least
+\(\lceil n/2\rceil\) distinct positive distances.
+\end{theorem}
+
+In particular the theorem implies both the Erd\H{o}s pinned bound and
+Fishburn's proposed lower bound for every convex polygon with rational
+vertices. For odd \(n\) it gives one more distance at the best pin than
+the Erd\H{o}s bound requires. The arithmetic hypothesis enters through a partition available
+for every rational configuration. After a similarity, its two parts have
+the property that every within-part squared distance is even and every
+between-part squared distance is odd. A pin can therefore count distances
+to the two parts separately. The induction uses one further observation:
+when a pair of sites already has an equidistant witness inside its own
+part, fewer such witnesses can occur outside, since they all lie on the
+same perpendicular bisector.
+
+\section{Proof}
+
+For \(X,Y\subseteq P\), let \(T(X,Y)\) be the sum, over pins \(p\in X\),
+of the number of distinct positive distances from \(p\) to \(Y\).
+Write \(I(X,Y)\) for the number of pairs \((p,\{x,y\})\) with \(p\in X\),
+\(x,y\in Y\setminus\{p\}\), \(x\ne y\), and \(|p-x|=|p-y|\).
+For each pin, group the targets in \(Y\setminus\{p\}\) by distance.
+A nonempty group of size \(j\) contributes \(1\) to \(T(X,Y)\)
+and \(\binom j2\) to \(I(X,Y)\). Since \(\binom j2\ge j-1\),
+\begin{equation}\label{eq:loss}
+               I(X,Y)\ \ge\ |X||Y|-|X\cap Y|-T(X,Y).
+\end{equation}
+For any fixed pair in \(Y\) there are at most two pins on its
+perpendicular bisector, so
+\begin{equation}\label{eq:bisector}
+                          I(P,Y)\le |Y|(|Y|-1).
+\end{equation}
+
+\begin{lemma}\label{lem:split}
+Every finite \(P\subset\QQ^2\) with at least two points admits a
+partition into nonempty sets \(A,B\) such that
+\[
+                     T(P,P)=T(P,A)+T(P,B).
+\]
+\end{lemma}
+\begin{proof}
+Clear denominators and identify the resulting points with Gaussian
+integers. Translate one of them to the origin and divide them all by
+the largest common power of \(1+i\). These operations are similarities.
+Both residue classes modulo \(1+i\) are now occupied. For a Gaussian
+integer \(z=x+iy\), the integer \(|z|^2=x^2+y^2\) is even precisely
+when \(1+i\) divides \(z\). At any pin the positive squared distances
+to its own class are even and those to the other class are odd.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Two points give a sum of two. Suppose \(n\ge3\) and apply
+Lemma~\ref{lem:split}. Set \(a=|A|\), \(b=|B|\), choosing the labels so
+that \(a\ge b\); thus \(a\ge2\). First consider all distances to the
+smaller part. Applying \eqref{eq:loss} and \eqref{eq:bisector} with
+targets in \(B\) gives
+\begin{equation}\label{eq:minority}
+                T(P,B)\ge b(n-1)-b(b-1)=ab.
+\end{equation}
+
+Put \(U=T(A,A)\) and \(V=T(B,A)\). By induction \(U\ge a^2/2\).
+The \(a(a-1)\) incidences between distinct sites of \(A\) contribute
+at least \(a(a-1)-U\) isosceles triples with pin in \(A\), by
+\eqref{eq:loss}. Subtracting these from the upper bound
+\eqref{eq:bisector} leaves \(I(B,A)\le U\). Let \(j_1,\ldots,j_V\) be
+the sizes of the occupied distance groups to \(A\) at pins in \(B\).
+Then
+\[
+  \sum_{i=1}^{V}j_i=ab,\qquad
+  \sum_{i=1}^{V}j_i^2=ab+2I(B,A)\le ab+2U.
+\]
+Cauchy--Schwarz yields \(V\ge (ab)^2/(ab+2U)\). To use the inductive
+bound on \(U\), set \(u_0=a^2/2\) and \(f(u)=u+(ab)^2/(ab+2u)\).
+For \(u\ge u_0\),
+\[
+ f(u)-f(u_0)=(u-u_0)
+ \left(1-\frac{2(ab)^2}{(ab+2u)(ab+2u_0)}\right)\ge0,
+\]
+since \(ab+2u_0=a(a+b)\ge2ab\). Consequently
+\[
+   T(P,A)=U+V\ge f(u_0)
+   =\frac{a^2}{2}+\frac{ab^2}{a+b}
+   \ge\frac{a^2+b^2}{2}.
+\]
+Adding \eqref{eq:minority} gives \(T(P,P)\ge(a+b)^2/2\).
+The assertion about a single pin follows by averaging and integrality.
+\end{proof}
+
+\subsection*{An equality example}
+Take the four sites \((\pm3,\pm3)\) and the four sites
+\((\pm5,0),(0,\pm5)\). Their hull is a strictly convex octagon.
+Each pin sees two positive distances within its own square.
+From a pin of either square, the four vertices of the other square
+fall into two pairs at different distances. The internal squared
+distances are even and the cross squared distances are odd.
+Thus every pin sees four distances and the sum is \(32=8^2/2\).
+
+\section*{Formal verification}
+The accompanying Lean~4 development proves Theorem~\ref{thm:main}
+for the standard Euclidean metric, deduces the convex-polygon statement
+from extremality in the real convex hull, and checks the eight-point
+equality example. It uses a weighted second-moment inequality obtained
+by summing $(2a-bj)^2\ge0$ over the occupied groups in place of the
+Cauchy--Schwarz calculation above. The source and pinned dependencies
+are available with the \href{https://doi.org/10.5281/zenodo.24749631}{archived manuscript}.
+
+\section*{Author contributions and use of AI}
+Peiwei Wu and Qian Peng selected the rational-coordinate case of the
+pinned-distance problem for investigation. Codex carried out
+the literature search, derived the parity and counting argument,
+formalized it in Lean, and drafted and revised the manuscript.
+
+\begin{thebibliography}{9}
+\bibitem{erdos} P.~Erd\H{o}s,
+  \href{https://doi.org/10.2307/2305092}{On sets of distances of \(n\) points},
+  \emph{Amer. Math. Monthly} \textbf{53} (1946), 248--250.
+\bibitem{fishburn} P.~Fishburn, Distances in convex polygons,
+  in \emph{The Mathematics of Paul Erd\H{o}s I}, 2nd ed.,
+  Springer, 2013, 483--492.
+  \href{https://doi.org/10.1007/978-1-4614-7258-2_30}{doi:10.1007/978-1-4614-7258-2\_30}.
+\bibitem{nppz} G.~Nivasch, J.~Pach, R.~Pinchasi and S.~Zerbib,
+  The number of distinct distances from a vertex of a convex polygon,
+  \emph{J. Comput. Geom.} \textbf{4} (2013), 1--12.
+  \href{https://arxiv.org/abs/1207.1266}{arXiv:1207.1266}.
+\end{thebibliography}
+\end{document}

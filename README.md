@@ -8,6 +8,10 @@ For any set of $n$ points on a fixed noncircular, strictly convex, real-analytic
 
 The smooth construction gives a different outcome. For each $1/2<c<1$ there is one smooth oval of positive curvature with no circular arc that contains arbitrarily large samples in which every point determines at most $c n$ distances. The bounds for analytic ovals depend on the supporting curve or its degree. The sharp half bound for arbitrary convex polygons remains open.
 
+## Companion paper on rational coordinates
+
+[Average pinned distances in the rational plane](rational-plane/) proves that any set of $n \ge 2$ rational planar points with no three collinear has total pinned-distance count at least $n^2/2$. The [archived paper and complete Lean proof](https://doi.org/10.5281/zenodo.24749631) contain the convex-polygon corollary and an integer octagon attaining equality.
+
 ## Verification
 
 The paper gives the geometric and incidence arguments in writing. Lean 4.33.1 verifies six supporting lemmas. [ChordJets.lean](verification/ChordJets.lean) checks the finite jet identities and consequences of constant speed used in the curvature argument. [ShellCounts.lean](verification/ShellCounts.lean) counts ordered equal-distance pairs, bounds lost distances and extracts a pin by averaging. The analytic continuation, curve classification and published incidence theorems used for the main result are outside the Lean development.
