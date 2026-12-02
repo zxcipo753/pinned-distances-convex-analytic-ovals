@@ -2,7 +2,7 @@
 
 Peiwei Wu and Qian Peng · Version 1.1.0 · 3 December 2026
 
-[First archived version](https://doi.org/10.5281/zenodo.24747778) · [Read the paper](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](analytic-ovals-source-and-lean.zip) · [Erdős problem 982](https://www.erdosproblems.com/982)
+[Version 1.1.0 DOI](https://doi.org/10.5281/zenodo.24762571) · [First archived version](https://doi.org/10.5281/zenodo.24747778) · [Read the paper](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](analytic-ovals-source-and-lean.zip) · [Erdős problem 982](https://www.erdosproblems.com/982)
 
 For any set of $n$ points on a fixed noncircular, strictly convex, real-analytic closed plane curve $\Gamma$, some point determines at least $n-1-O_\Gamma(n^{5/6})$ distinct positive distances to the other points. For algebraic ovals of degree at most $d$ the loss improves to $O_d(n^{5/7})$. The proof relates isosceles triples to a local midpoint identity that forces constant curvature.
 

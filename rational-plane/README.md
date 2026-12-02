@@ -2,7 +2,7 @@
 
 Peiwei Wu and Qian Peng · Version 1.1.0 · 3 December 2026
 
-[English manuscript](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](rational-plane-source-and-lean.zip) · [First archived version](https://doi.org/10.5281/zenodo.24749631) · [Main Lean theorems](verification/RationalPinnedDistances.lean)
+[English manuscript](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](rational-plane-source-and-lean.zip) · [Version 1.1.0 DOI](https://doi.org/10.5281/zenodo.24762670) · [First archived version](https://doi.org/10.5281/zenodo.24749631) · [Main Lean theorems](verification/RationalPinnedDistances.lean)
 
 For any set of $n\ge 2$ rational planar points with no three collinear, let $D(p)$ count the distinct positive Euclidean distances from $p$ to the other points. We prove
 
