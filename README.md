@@ -1,8 +1,8 @@
 # Pinned distances on convex analytic ovals
 
-Peiwei Wu and Qian Peng · Version 1.0.0 · 2 December 2026
+Peiwei Wu and Qian Peng · Version 1.1.0 · 3 December 2026
 
-[Archived preprint (DOI 10.5281/zenodo.24747778)](https://doi.org/10.5281/zenodo.24747778) · [Read the paper](paper.pdf) · [TeX source](paper.tex) · [Lean lemmas and check records](verification/) · [Erdős problem 982](https://www.erdosproblems.com/982)
+[First archived version](https://doi.org/10.5281/zenodo.24747778) · [Read the paper](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](analytic-ovals-source-and-lean.zip) · [Erdős problem 982](https://www.erdosproblems.com/982)
 
 For any set of $n$ points on a fixed noncircular, strictly convex, real-analytic closed plane curve $\Gamma$, some point determines at least $n-1-O_\Gamma(n^{5/6})$ distinct positive distances to the other points. For algebraic ovals of degree at most $d$ the loss improves to $O_d(n^{5/7})$. The proof relates isosceles triples to a local midpoint identity that forces constant curvature.
 
@@ -10,7 +10,7 @@ The smooth construction gives a different outcome. For each $1/2<c<1$ there is o
 
 ## Companion paper on rational coordinates
 
-[Average pinned distances in the rational plane](rational-plane/) proves that any set of $n \ge 2$ rational planar points with no three collinear has total pinned-distance count at least $n^2/2$. The [archived paper and complete Lean proof](https://doi.org/10.5281/zenodo.24749631) contain the convex-polygon corollary and an integer octagon attaining equality.
+[Average pinned distances in the rational plane](rational-plane/) proves that any set of $n \ge 2$ rational planar points with no three collinear has total pinned-distance count at least $n^2/2$. The equality cases are pairs of points, rhombi and eight-point configurations formed by two concentric squares at a relative angle of 45°. The companion paper proves the classification geometrically and provides a Lean proof of the average bound and the recursive equality conditions.
 
 ## Verification
 
@@ -19,17 +19,15 @@ The paper gives the geometric and incidence arguments in writing. Lean 4.33.1 ve
 With elan and Git installed, run in the repository root:
 
 ```sh
-lake update
 lake exe cache get
-lake env lean verification/ChordJets.lean
-lake env lean verification/ShellCounts.lean
+lake build
 ```
 
-The accompanying check records list the axioms of all six statements and the source checksums. To rebuild the manuscript, run `tectonic paper.tex`.
+The [build report](verification/build-check.txt) and the accompanying check records list the axioms of all six statements and the source checksums. To rebuild the manuscript, run `tectonic paper.tex`.
 
 ## Author contributions and use of AI
 
-The authors selected Erdős's pinned-distance problem for investigation. Codex assisted with the literature search, the bisector and curvature arguments, and drafting and revising the manuscript. Codex also formalized the finite jet identities and the distance-shell counting and averaging lemmas in Lean. The incidence estimates used in the proof are the published mathematical results cited in the paper.
+Peiwei Wu and Qian Peng selected Erdős's pinned-distance problem for investigation and directed the mathematical analysis and revisions. Codex assisted with the literature search, the bisector and curvature arguments, the Lean formalization of the six supporting lemmas, and the drafting and revision of the manuscript.
 
 ## Reuse
 

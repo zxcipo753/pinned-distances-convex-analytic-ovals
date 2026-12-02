@@ -1,0 +1,18 @@
+Lean 4.33.1
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Command: lake build
+Exit status: 0
+
+Source SHA-256 values
+6af9d9b898de1782c794c09a4b8907aef54c623593e731774c50d424fbe28581  ChordJets.lean
+d7df5e1b69bf13fbd08711304e38b2dfb3e2eaab7dc79e2315dfaa416925bb89  ShellCounts.lean
+
+ℹ [8706/8708] Built ChordJets (14s)
+info: verification/ChordJets.lean:81:0: 'PinnedDistances.odd_squared_displacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ChordJets.lean:82:0: 'PinnedDistances.constant_speed_derivatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ChordJets.lean:83:0: 'PinnedDistances.quintic_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8707/8708] Built ShellCounts (26s)
+info: verification/ShellCounts.lean:71:0: 'PinnedDistances.orderedCollisions_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ShellCounts.lean:72:0: 'PinnedDistances.twice_row_deficit_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: verification/ShellCounts.lean:73:0: 'PinnedDistances.exists_pin_twice_deficit_le_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8708 jobs).

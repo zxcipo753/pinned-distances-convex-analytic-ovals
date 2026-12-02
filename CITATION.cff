@@ -7,8 +7,8 @@ authors:
     given-names: Peiwei
   - family-names: Peng
     given-names: Qian
-version: 1.0.0
-date-released: 2026-12-02
+version: 1.1.0
+date-released: 2026-12-03
 license: CC-BY-4.0
 repository-code: "https://github.com/zxcipo753/pinned-distances-convex-analytic-ovals"
 preferred-citation:
@@ -20,5 +20,5 @@ preferred-citation:
     - family-names: Peng
       given-names: Qian
   year: 2026
-  doi: "10.5281/zenodo.24747778"
-  url: "https://doi.org/10.5281/zenodo.24747778"
+  doi: "10.5281/zenodo.24747777"
+  url: "https://doi.org/10.5281/zenodo.24747777"

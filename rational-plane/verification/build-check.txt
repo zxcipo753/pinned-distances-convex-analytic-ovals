@@ -1,0 +1,28 @@
+Lean 4.33.1
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Command: lake build
+Exit status: 0
+Build completed successfully (8719 jobs).
+
+Axiom audit
+RationalEqualityGeometry.moments_of_three_pins: [propext, Classical.choice, Quot.sound]
+RationalEqualityGeometry.no_equal_radius_bisector: [propext, Classical.choice, Quot.sound]
+RationalOctagon.card_sites: [propext, Quot.sound]
+RationalOctagon.distances_at_each_site: [propext, Classical.choice, Quot.sound]
+RationalOctagon.four_distances: [propext, Classical.choice, Quot.sound]
+RationalOctagon.distances_positive: [propext, Classical.choice, Quot.sound]
+RationalOctagon.no_three_collinear: [propext, Classical.choice, Quot.sound]
+RationalOctagon.strict_support: [propext, Classical.choice, Quot.sound]
+RationalParitySplit.exists_split: [propext, Classical.choice, Quot.sound]
+PinnedDistances.orderedCollisions_card: [propext, Classical.choice, Quot.sound]
+PinnedDistances.twice_row_deficit_le: [propext, Classical.choice, Quot.sound]
+PinnedDistances.exists_pin_twice_deficit_le_total: [propext, Classical.choice, Quot.sound]
+RationalHalf.sum_squared_distance_counts: [propext, Classical.choice, Quot.sound]
+RationalHalf.exists_pin_ceiling_half: [propext, Classical.choice, Quot.sound]
+RationalPinnedDistances.average_half: [propext, Classical.choice, Quot.sound]
+RationalPinnedDistances.exists_pin_ceiling_half: [propext, Classical.choice, Quot.sound]
+RationalPinnedDistances.convex_polygon: [propext, Classical.choice, Quot.sound]
+RationalPinnedDistances.octagon_equality: [propext, Classical.choice, Quot.sound]
+RationalEqualityCounts.split_rigidity: [propext, Classical.choice, Quot.sound]
+RationalEqualityCard.equality_card_is_power_of_two: [propext, Classical.choice, Quot.sound]
+RationalPropositionThree.proposition_three: [propext, Classical.choice, Quot.sound]

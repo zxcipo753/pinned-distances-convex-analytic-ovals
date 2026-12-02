@@ -10,4 +10,4 @@ rev = "0df444a360eaa60ab8c11dca51a86af692955474"
 [[lean_lib]]
 name = "RationalPinnedDistances"
 srcDir = "verification"
-globs = ["ShellCounts", "RationalBisector", "RationalParitySplit", "RationalShells", "RationalInduction", "RationalHalf", "RationalEuclidean", "RationalOctagon", "RationalPinnedDistances"]
+globs = ["ShellCounts", "RationalBisector", "RationalParitySplit", "RationalShells", "RationalInduction", "RationalHalf", "RationalEuclidean", "RationalOctagon", "RationalPinnedDistances", "RationalEqualityCounts", "RationalEqualityCard", "RationalEqualityGeometry", "RationalPropositionThree"]
