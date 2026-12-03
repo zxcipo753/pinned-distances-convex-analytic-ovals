@@ -105,6 +105,11 @@ at most two points of \(P\), whence
   I(P,Y)\ \le\ 2\binom{|Y|}{2}\ =\ |Y|(|Y|-1).
 \end{equation}
 
+The integer-lattice partition in \emph{Divide Points}~\cite{dividepoints}
+separates all within-part distances from all cross-part distances.
+After clearing denominators this gives the following lemma. We include the
+parity argument in Gaussian integer notation.
+
 \begin{lemma}\label{lem:split}
 Every finite set \(P\subset\QQ^2\) with at least two points admits a
 partition into nonempty subsets \(A,B\) such that
@@ -259,6 +264,10 @@ Codex assisted with the literature search, the counting and geometric
 arguments, the Lean proofs, and drafting and revising the manuscript.
 
 \begin{thebibliography}{9}
+\bibitem{dividepoints} \emph{Divide Points}, problem E, Good Bye 2019,
+  \href{https://codeforces.com/problemset/problem/1270/E}{Codeforces 1270E} (2019).
+  See also AnandOza's parity argument in the
+  \href{https://codeforces.com/blog/entry/72611}{editorial discussion}.
 \bibitem{erdos46} P.~Erd\H{o}s,
   \href{https://doi.org/10.2307/2305092}{On sets of distances of \(n\) points},
   \emph{Amer. Math. Monthly} \textbf{53} (1946), 248--250.

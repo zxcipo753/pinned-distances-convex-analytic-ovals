@@ -1,14 +1,18 @@
 # Average pinned distances in the rational plane
 
-Peiwei Wu and Qian Peng · Version 1.1.0 · 3 December 2026
+Peiwei Wu and Qian Peng · Version 1.1.1 · 3 December 2026
 
-[English manuscript](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](rational-plane-source-and-lean.zip) · [Version 1.1.0 DOI](https://doi.org/10.5281/zenodo.24762670) · [First archived version](https://doi.org/10.5281/zenodo.24749631) · [Main Lean theorems](verification/RationalPinnedDistances.lean)
+[English manuscript](paper.pdf) · [TeX source](paper.tex) · [Source and Lean proof bundle](rational-plane-source-and-lean.zip) · [Version 1.1.1 DOI](https://doi.org/10.5281/zenodo.24764922) · [First archived version](https://doi.org/10.5281/zenodo.24749631) · [Main Lean theorems](verification/RationalPinnedDistances.lean)
 
 For any set of $n\ge 2$ rational planar points with no three collinear, let $D(p)$ count the distinct positive Euclidean distances from $p$ to the other points. We prove
 
 $$\sum_p D(p)\ge n^2/2.$$
 
 Some point therefore sees at least $\lceil n/2\rceil$ distinct distances. This gives the rational-coordinate case of [Erdős problem 982](https://www.erdosproblems.com/982) and implies [Fishburn's proposed lower bound](https://doi.org/10.1007/978-1-4614-7258-2_30) for convex polygons with rational vertices. Equality holds precisely for two points, the vertices of a rhombus, or two concentric squares with their diagonals at 45° to one another. The eight-point integer example attains equality at every pin. The case of arbitrary real vertices in the Erdős problem remains open.
+
+The integer-lattice partition is credited to the 2019 [Divide Points problem](https://codeforces.com/problemset/problem/1270/E) and the parity argument in its [editorial discussion](https://codeforces.com/blog/entry/72611).
+
+Hexagon submission identifier: `hexagon:2612.00264`.
 
 ## Rebuild the verification
 
